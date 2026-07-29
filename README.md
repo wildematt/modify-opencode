@@ -6,7 +6,7 @@ Modify lets you adjust a rendered webpage in Chrome and copy a structured implem
 
 ## Install
 
-After the npm release, install into the current project:
+Install into the current project:
 
 ```bash
 npx modify-opencode init
