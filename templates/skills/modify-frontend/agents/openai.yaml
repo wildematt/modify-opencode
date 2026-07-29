@@ -1,0 +1,4 @@
+interface:
+  display_name: "Modify Frontend"
+  short_description: "Implement Modify visual change exports safely"
+  default_prompt: "Use $modify-frontend to implement this Modify visual change request in the current repository."

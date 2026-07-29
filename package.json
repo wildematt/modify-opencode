@@ -1,0 +1,38 @@
+{
+  "name": "modify-opencode",
+  "version": "0.1.0",
+  "description": "Install an OpenCode command and skill for implementing visual change prompts exported by Modify.",
+  "type": "module",
+  "bin": {
+    "modify-opencode": "bin/modify-opencode.js"
+  },
+  "files": [
+    "bin",
+    "src",
+    "templates",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "check": "node --check bin/modify-opencode.js && node --check src/installer.js",
+    "test": "node --test",
+    "verify": "npm run check && npm test && npm pack --dry-run"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "opencode",
+    "modify",
+    "frontend",
+    "visual-editor",
+    "ai-coding-agent"
+  ],
+  "author": "Matt Shan",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/wildematt/modify-opencode.git"
+  },
+  "homepage": "https://modifyit.top/use-cases/opencode"
+}
